@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SINGULARITY: Cosmic Merge | Kryosyn Interactive</title>
+<meta name="description" content="Fire orbs into orbit, merge them into stars and take down giant bosses. SINGULARITY: Cosmic Merge is coming soon to Google Play.">
+<meta property="og:title" content="SINGULARITY: Cosmic Merge">
+<meta property="og:description" content="Fire orbs into orbit, merge them into stars and take down giant bosses.">
+<meta property="og:image" content="https://kryosyninteractive.github.io/assets/share.jpg">
+<meta property="og:url" content="https://kryosyninteractive.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#07060c">
+<link rel="icon" href="assets/icon.png">
+<style>
+@font-face{font-family:Orbitron;src:url(assets/Orbitron-Bold.ttf);font-weight:700;font-display:swap}
+@font-face{font-family:Barlow;src:url(assets/barlow-latin-400-normal.woff2);font-weight:400;font-display:swap}
+@font-face{font-family:Barlow;src:url(assets/barlow-latin-600-normal.woff2);font-weight:600;font-display:swap}
+:root{--night:#07060c;--deep:#0f0d18;--gold:#e6bd72;--ember:#ff9a4a;--teal:#6fe3cf;--ink:#f3efe6;--soft:#b9b3c4}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--night);color:var(--ink);font:400 1.125rem/1.6 Barlow,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--teal)}
+a:focus-visible{outline:3px solid var(--teal);outline-offset:4px;border-radius:4px}
+.wrap{width:min(1120px,100% - 2.5rem);margin-inline:auto}
+h1,h2,h3{font-family:Orbitron,sans-serif;font-weight:700;line-height:1.15;text-wrap:balance}
+.hero{position:relative;min-height:min(92vh,860px);display:flex;align-items:flex-end;overflow:hidden;isolation:isolate}
+.hero .art{position:absolute;inset:0;z-index:-2;background:url(assets/hero.jpg) right top/cover no-repeat}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(to top,var(--night) 3%,rgba(7,6,12,.55) 38%,rgba(7,6,12,0) 68%),linear-gradient(to right,rgba(7,6,12,.82),rgba(7,6,12,0) 58%)}
+.hero .wrap{padding-block:3rem 4.5rem}
+.logo{display:block;width:min(500px,86%);height:auto;margin-left:-.6rem}
+.hero h1{font-size:clamp(1.55rem,3.6vw,2.5rem);margin-top:1.2rem;max-width:17ch}
+.hero p{color:var(--ink);max-width:42ch;margin-top:.9rem}
+.soon{display:inline-block;margin-top:1.7rem;padding:.85rem 1.5rem;font:700 1rem Orbitron,sans-serif;color:#241303;background:linear-gradient(#ffd58c,#f0933a);clip-path:polygon(14px 0,calc(100% - 14px) 0,100% 50%,calc(100% - 14px) 100%,14px 100%,0 50%);padding-inline:2.1rem}
+.how{padding-block:4.5rem;background:linear-gradient(var(--night),var(--deep))}
+.how .wrap{display:grid;grid-template-columns:1fr 1.25fr;gap:3rem;align-items:start}
+h2{font-size:clamp(1.5rem,3.2vw,2.2rem)}
+.how dl{display:grid;gap:1.6rem}
+.how dt{font:700 1.1rem Orbitron,sans-serif;color:var(--gold)}
+.how dd{margin:.25rem 0 0;color:var(--soft);max-width:52ch}
+.worlds{padding-block:4.5rem;background:var(--deep)}
+.worlds h2{margin-bottom:2.2rem}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:1.75rem}
+figure img{display:block;width:100%;height:auto;border-radius:18px;border:1px solid rgba(230,189,114,.38);box-shadow:0 24px 50px -22px #000}
+figcaption{margin-top:1rem}
+figcaption b{display:block;font:700 1.05rem Orbitron,sans-serif;color:var(--gold)}
+figcaption span{color:var(--soft)}
+.studio{padding-block:4.5rem}
+.studio .wrap{display:grid;grid-template-columns:220px 1fr;gap:2.75rem;align-items:center}
+.studio img{width:100%;height:auto;mix-blend-mode:lighten}
+.studio p{color:var(--soft);max-width:56ch;margin-top:.8rem}
+.studio .mail{font-weight:600;overflow-wrap:anywhere}
+footer{border-top:1px solid rgba(230,189,114,.22);padding-block:1.75rem;font-size:1rem;color:var(--soft)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:.6rem 1.75rem;align-items:center}
+footer span{margin-right:auto}
+footer a{color:var(--ink);padding-block:.5rem}
+@media (max-width:760px){
+ .hero{min-height:88svh}.hero .art{background-position:87% 0;background-size:auto 58%;}
+ .hero::after{background:linear-gradient(to top,var(--night) 43%,rgba(7,6,12,.3) 62%,rgba(7,6,12,0))}
+ .hero .wrap{padding-block:2rem 3rem}
+ .how .wrap,.studio .wrap{grid-template-columns:1fr;gap:1.75rem}
+ .how,.worlds,.studio{padding-block:3.25rem}
+ .shots{grid-template-columns:repeat(3,74%);overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-1.25rem;padding:0 1.25rem 1rem;gap:1rem}
+ .shots figure{scroll-snap-align:center}
+ .studio img{width:170px}
+ footer span{width:100%}
+}
+@media (prefers-reduced-motion:no-preference){
+ .hero .art{animation:drift 18s ease-out both}
+ @keyframes drift{from{transform:scale(1.07)}to{transform:none}}
+}
+</style>
+</head>
+<body>
+<header class="hero">
+ <div class="art"></div>
+ <div class="wrap">
+  <img class="logo" src="assets/logo.webp" width="1100" height="613" alt="SINGULARITY">
+  <h1>Build a star. Bring down a titan.</h1>
+  <p>Fire orbs into orbit, merge them into something bigger, and aim for the weak spot before your shots run out.</p>
+  <span class="soon">COMING SOON TO GOOGLE PLAY</span>
+ </div>
+</header>
+<main>
+ <section class="how"><div class="wrap">
+  <h2>Every shot changes the sky</h2>
+  <dl>
+   <div><dt>Aim into the well</dt><dd>Gravity pulls every orb toward the center. Use the curve to reach the spots a straight shot can't.</dd></div>
+   <div><dt>Merge up</dt><dd>Two matching orbs become one bigger orb. Chain them together to build a combo and light a nova.</dd></div>
+   <div><dt>Find the weak spot</dt><dd>Each realm ends with a boss that fights in its own way. Good aim beats fast tapping.</dd></div>
+  </dl>
+ </div></section>
+ <section class="worlds"><div class="wrap">
+  <h2>Three worlds, twelve bosses</h2>
+  <div class="shots" tabindex="0" aria-label="Screenshots from the game">
+   <figure><img src="assets/world1.jpg" width="720" height="1280" loading="lazy" alt="Fighting the Eclipse Archon in a purple crystal arena"><figcaption><b>The Astral Reach</b><span>Where your journey starts.</span></figcaption></figure>
+   <figure><img src="assets/world2.jpg" width="720" height="1280" loading="lazy" alt="Orbs merging above floating golden stairways"><figcaption><b>Chrono Abyss</b><span>Broken palaces drifting past a black hole.</span></figcaption></figure>
+   <figure><img src="assets/world3.jpg" width="720" height="1280" loading="lazy" alt="The Crystal Leviathan coiled around the arena"><figcaption><b>Glacial Deep</b><span>Something huge lives under the ice.</span></figcaption></figure>
+  </div>
+ </div></section>
+ <section class="studio" id="contact"><div class="wrap">
+  <img src="assets/studio.webp" width="312" height="272" loading="lazy" alt="Kryosyn Interactive">
+  <div><h2>A small independent studio</h2>
+  <p>Kryosyn Interactive makes SINGULARITY: Cosmic Merge. If you find a bug, have an idea or need help, write to us.</p>
+  <p class="mail"><a href="mailto:support.kryosyn@gmail.com">support.kryosyn@gmail.com</a></p></div>
+ </div></section>
+</main>
+<footer><div class="wrap"><span>&copy; 2026 Kryosyn Interactive</span>
+ <a href="https://kryosyninteractive.github.io/singularity-news/privacy.html">Privacy Policy</a>
+ <a href="https://kryosyninteractive.github.io/singularity-news/terms.html">Terms of Use</a>
+ <a href="https://x.com/kryosyninteractive">X</a></div></footer>
+</body>
+</html>
