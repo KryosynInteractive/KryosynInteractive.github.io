@@ -55,7 +55,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:.6rem 1.75rem;align-items:center}
 footer span{margin-right:auto}
 footer a{color:var(--ink);padding-block:.5rem}
 @media (max-width:760px){
- .hero{min-height:88svh}.hero .art{background-position:87% 0;background-size:auto 58%;}
+ .logo{width:min(330px,80%)}
+ .hero{min-height:max(88svh,760px)}.hero .art{background-position:87% 0;background-size:auto 58%;}
  .hero::after{background:linear-gradient(to top,var(--night) 43%,rgba(7,6,12,.3) 62%,rgba(7,6,12,0))}
  .hero .wrap{padding-block:2rem 3rem}
  .how .wrap,.studio .wrap{grid-template-columns:1fr;gap:1.75rem}
@@ -108,6 +109,6 @@ footer a{color:var(--ink);padding-block:.5rem}
 <footer><div class="wrap"><span>&copy; 2026 Kryosyn Interactive</span>
  <a href="https://kryosyninteractive.github.io/singularity-news/privacy.html">Privacy Policy</a>
  <a href="https://kryosyninteractive.github.io/singularity-news/terms.html">Terms of Use</a>
- <a href="https://x.com/kryosyninteractive">X</a></div></footer>
+ </div></footer>
 </body>
 </html>
