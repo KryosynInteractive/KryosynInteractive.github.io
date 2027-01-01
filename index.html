@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SINGULARITY: Cosmic Merge | Kryosyn Interactive</title>
-<meta name="description" content="Fire orbs into orbit, merge them into stars and take down giant bosses. SINGULARITY: Cosmic Merge is coming soon to Google Play.">
+<meta name="description" content="Fire orbs into orbit, merge them into stars and take down giant bosses. SINGULARITY: Cosmic Merge comes to Android on January 13. Pre-register on Google Play.">
 <meta property="og:title" content="SINGULARITY: Cosmic Merge">
 <meta property="og:description" content="Fire orbs into orbit, merge them into stars and take down giant bosses.">
 <meta property="og:image" content="https://kryosyninteractive.github.io/assets/share.jpg?v=3">
@@ -31,7 +31,17 @@ h1,h2,h3{font-family:Orbitron,sans-serif;font-weight:700;line-height:1.15;text-w
 .logo{display:block;width:min(500px,86%);height:auto;margin-left:-.6rem}
 .hero h1{font-size:clamp(1.55rem,3.6vw,2.5rem);margin-top:1.2rem;max-width:17ch}
 .hero p{color:var(--ink);max-width:42ch;margin-top:.9rem}
-.soon{display:inline-block;margin-top:1.7rem;padding:.85rem 1.5rem;font:700 1rem Orbitron,sans-serif;color:#241303;background:linear-gradient(#ffd58c,#f0933a);clip-path:polygon(14px 0,calc(100% - 14px) 0,100% 50%,calc(100% - 14px) 100%,14px 100%,0 50%);padding-inline:2.1rem}
+.soon{display:inline-block;margin-top:1.7rem;padding:.85rem 1.5rem;font:700 1rem Orbitron,sans-serif;color:#241303;background:linear-gradient(#ffd58c,#f0933a);clip-path:polygon(14px 0,calc(100% - 14px) 0,100% 50%,calc(100% - 14px) 100%,14px 100%,0 50%);padding-inline:2.1rem;text-decoration:none}
+a.soon:hover{filter:brightness(1.1)}
+a.soon:focus-visible{outline:0;filter:brightness(1.25)}
+.hero p.date{margin-top:.8rem;color:var(--soft)}
+.trailer{padding-block:4.5rem;background:var(--deep)}
+.trailer .wrap{display:grid;grid-template-columns:minmax(0,340px) 1fr;gap:3.5rem;align-items:center;justify-content:center}
+.trailer p{color:var(--soft);max-width:44ch;margin-top:1rem}
+.play{position:relative;display:block;width:100%;aspect-ratio:9/16;border-radius:18px;overflow:hidden;border:1px solid rgba(230,189,114,.38);box-shadow:0 24px 50px -22px #000;background:#000}
+.play img,.play iframe{display:block;width:100%;height:100%;object-fit:cover;border:0}
+.play span{position:absolute;left:50%;bottom:9%;transform:translateX(-50%);padding:.8rem 1.9rem;font:700 1rem Orbitron,sans-serif;color:#241303;white-space:nowrap;background:linear-gradient(#ffd58c,#f0933a);clip-path:polygon(14px 0,calc(100% - 14px) 0,100% 50%,calc(100% - 14px) 100%,14px 100%,0 50%)}
+.play:hover span{filter:brightness(1.1)}
 .how{padding-block:4.5rem;background:linear-gradient(var(--night),var(--deep))}
 .how .wrap{display:grid;grid-template-columns:1fr 1.25fr;gap:3rem;align-items:start}
 h2{font-size:clamp(1.5rem,3.2vw,2.2rem)}
@@ -59,8 +69,10 @@ footer a{color:var(--ink);padding-block:.5rem}
  .hero{min-height:max(88svh,760px)}.hero .art{background-position:87% 0;background-size:auto 58%;}
  .hero::after{background:linear-gradient(to top,var(--night) 43%,rgba(7,6,12,.3) 62%,rgba(7,6,12,0))}
  .hero .wrap{padding-block:2rem 3rem}
- .how .wrap,.studio .wrap{grid-template-columns:1fr;gap:1.75rem}
- .how,.worlds,.studio{padding-block:3.25rem}
+ .how .wrap,.studio .wrap,.trailer .wrap{grid-template-columns:1fr;gap:1.75rem}
+ .hero .soon{font-size:.82rem;padding-inline:1.5rem;white-space:nowrap}
+ .trailer .play{max-width:340px;margin-inline:auto}
+ .how,.worlds,.studio,.trailer{padding-block:3.25rem}
  .shots{grid-template-columns:repeat(3,74%);overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-1.25rem;padding:0 1.25rem 1rem;gap:1rem}
  .shots figure{scroll-snap-align:center}
  .studio img{width:170px}
@@ -79,7 +91,8 @@ footer a{color:var(--ink);padding-block:.5rem}
   <img class="logo" src="assets/logo.webp" width="1100" height="613" alt="SINGULARITY">
   <h1>Build a star. Bring down a titan.</h1>
   <p>Fire orbs into orbit, merge them into something bigger, and aim for the weak spot before your shots run out.</p>
-  <span class="soon">COMING SOON TO GOOGLE PLAY</span>
+  <a class="soon" href="https://play.google.com/store/apps/details?id=com.kryosyninteractive.singularity">PRE-REGISTER ON GOOGLE PLAY</a>
+  <p class="date">Out January 13, 2027 on Android.</p>
  </div>
 </header>
 <main>
@@ -90,6 +103,12 @@ footer a{color:var(--ink);padding-block:.5rem}
    <div><dt>Merge up</dt><dd>Two matching orbs become one bigger orb. Chain them together to build a combo and light a nova.</dd></div>
    <div><dt>Find the weak spot</dt><dd>Each realm ends with a boss that fights in its own way. Good aim beats fast tapping.</dd></div>
   </dl>
+ </div></section>
+ <section class="trailer" id="trailer"><div class="wrap">
+  <a class="play" id="play" href="https://youtu.be/dwzX3MEliho"><img src="assets/trailer.jpg" width="720" height="1280" loading="lazy" alt="A boss fight from the trailer"><span>WATCH TRAILER</span></a>
+  <div><h2>See it in motion</h2>
+  <p>39 seconds of the game in action: the aiming, the merging and the bosses waiting at the end of each realm.</p>
+  <a class="soon" href="https://play.google.com/store/apps/details?id=com.kryosyninteractive.singularity">PRE-REGISTER</a></div>
  </div></section>
  <section class="worlds"><div class="wrap">
   <h2>Three worlds, twelve bosses</h2>
@@ -106,9 +125,20 @@ footer a{color:var(--ink);padding-block:.5rem}
   <p class="mail"><a href="mailto:support.kryosyn@gmail.com">support.kryosyn@gmail.com</a></p></div>
  </div></section>
 </main>
-<footer><div class="wrap"><span>&copy; 2026 Kryosyn Interactive</span>
+<footer><div class="wrap"><span>&copy; 2027 Kryosyn Interactive</span>
  <a href="https://kryosyninteractive.github.io/singularity-news/privacy.html">Privacy Policy</a>
  <a href="https://kryosyninteractive.github.io/singularity-news/terms.html">Terms of Use</a>
  <a href="https://x.com/KryosynInteract">X</a></div></footer>
+<script>
+document.getElementById('play').addEventListener('click',function(e){
+ if(e.ctrlKey||e.metaKey||e.shiftKey)return;
+ e.preventDefault();
+ var d=document.createElement('div'),f=document.createElement('iframe');
+ d.className='play';f.src='https://www.youtube-nocookie.com/embed/dwzX3MEliho?autoplay=1&playsinline=1&rel=0';
+ f.title='SINGULARITY: Cosmic Merge trailer';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;
+ f.referrerPolicy='strict-origin-when-cross-origin';
+ d.appendChild(f);this.replaceWith(d);
+});
+</script>
 </body>
 </html>
